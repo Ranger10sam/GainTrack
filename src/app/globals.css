@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #0A0A0F;
+  --bg-secondary: #12121A;
+  --bg-tertiary: #1A1A25;
+  --border: #2A2A38;
+  --text-primary: #E8E8F0;
+  --text-secondary: #8888A0;
+  --text-muted: #55556A;
+  --accent-nutrition: #C5F467;
+  --accent-gym: #FF6B6B;
+  --accent-career: #6BC5FF;
+  --accent-habits: #C59DFF;
+  --accent-water: #47D4FF;
+  --accent-streak: #FFD700;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Scrollbar styling for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) var(--bg-secondary);
+}
+
+@theme inline {
+  --color-bg-primary: #0A0A0F;
+  --color-bg-secondary: #12121A;
+  --color-bg-tertiary: #1A1A25;
+  --color-border: #2A2A38;
+  --color-text-primary: #E8E8F0;
+  --color-text-secondary: #8888A0;
+  --color-text-muted: #55556A;
+  --color-accent-nutrition: #C5F467;
+  --color-accent-gym: #FF6B6B;
+  --color-accent-career: #6BC5FF;
+  --color-accent-habits: #C59DFF;
+  --color-accent-water: #47D4FF;
+  --color-accent-streak: #FFD700;
+}
